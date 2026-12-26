@@ -2,6 +2,17 @@
 
 一个基于 Python、Tkinter 和 `python-docx` 的本地报告结构生成工具，面向全国大学生电子设计竞赛（NUEDC）报告撰写。它用可视化方式编辑报告标题树和正文，把内容写入指定的 Word 模板，并自动处理标题编号、图注、表注和分页。
 
+## 下载
+
+- 最新版本与更新记录：[Releases](https://github.com/gyfisavailable/NUEDC-report-assistant/releases/latest)
+- 直接下载 v1.0.0 发布包：[NUEDC-report-assistant-1.0.0.zip](https://github.com/gyfisavailable/NUEDC-report-assistant/releases/download/v1.0.0/NUEDC-report-assistant-1.0.0.zip)
+
+也可以直接克隆仓库使用：
+
+```bash
+git clone https://github.com/gyfisavailable/NUEDC-report-assistant.git
+```
+
 ## 功能
 
 - 可视化编辑一级、二级、三级标题，支持套用默认模板。
