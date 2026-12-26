@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+~$*.docx
+.venv/
+venv/
+.env
+last_config.json
+
+# Generated reports stay local; only the placeholder and template are tracked.
+reports/*
+!reports/.gitkeep
